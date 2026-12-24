@@ -112,14 +112,14 @@ AssetFlow tracks equipment across five roles, from purchase requests and approva
 
 **[View code](https://github.com/Taha4962/niist-academia)** · [Open app](https://niist-academia.onrender.com/)
 
-### 💬 [LAMA AI](https://github.com/Taha4962/ai-chat-application) · AI chat
+### 💬 [LAMA AI](https://github.com/Taha4962/LAMA-AI) · AI chat
 
 **React · Express · MongoDB · Gemini API · Clerk**
 
 - Users can ask questions about uploaded images and return to earlier conversations.
 - I wrote the backend route that saves and retrieves chat history in MongoDB.
 
-**[View code](https://github.com/Taha4962/ai-chat-application)** · [Open app](https://ai-chat-application-ruddy.vercel.app/)
+**[View code](https://github.com/Taha4962/LAMA-AI)** · [Open app](https://lama-ai-taha4962s-projects.vercel.app/)
 
 ### ☁️ [Store It](https://github.com/Taha4962/Store_It) · Cloud storage
 
