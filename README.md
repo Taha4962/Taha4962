@@ -11,7 +11,7 @@
 
 <p align="center">
   <strong>Open to junior frontend and full-stack roles</strong><br>
-  Ranchi, India · Open to relocation and remote work
+  India · Open to relocation for on-site roles
 </p>
 
 <p align="center">
@@ -22,58 +22,116 @@
 
 ## 👨‍💻 About me
 
-I build web apps with **React and Node.js**. I enjoy tracing how a click in the interface turns into an API request and a database query.
+I build web applications with **React and Node.js**. I like working on features where two people use the same data but need different views, like a technician repairing a laptop and a manager tracking its cost.
 
-- 🏢 **Former Project Trainee** at Central Coalfields Limited, System Department · Aug–Sep 2026
-- 🎓 **B.Tech in Computer Science and Engineering** · NIIST, Bhopal · 2026
-- 🛠️ **Current focus** — React interfaces, REST APIs and role-based access
+- 🏢 **Project training** · Central Coalfields Limited (CCL), System Department · Aug–Sep 2026
+- 🎓 **B.Tech in Computer Science and Engineering** · NIIST · 2026
+- 🛠️ **Current focus** · React interfaces, REST APIs and role-based access
 
 ## 💼 Featured work
 
-### [AssetFlow](https://github.com/Taha4962/assetflow-ccl) · CCL training project
+### [AssetFlow](https://github.com/Taha4962/assetflow-ccl) · Departmental asset management
 
-**What should a technician see when they open a laptop’s asset record?**
+**Project Trainee at Central Coalfields Limited**  
+React · Node.js · Express · PostgreSQL · Prisma
 
-During my training at CCL, I traced purchase data from the React page through the Express API. I updated the Node.js service so maintenance staff could see equipment details without seeing the unit price, total amount or quantity. I tested the change locally.
+AssetFlow tracks equipment across five roles, from purchase requests and approvals to assignment, repair and disposal.
 
-**React · Express · PostgreSQL · Prisma**  
-[View source](https://github.com/Taha4962/assetflow-ccl) · [See the code change](https://github.com/Taha4962/assetflow-ccl/commit/ef3f727c327e2fb4845b37e7729f4e068c200c14#diff-7cb55cc174f5fd3edfb192eceef1e7bf2917195ae406f57648e7b578bf2867e8)
+**My contribution** — I traced purchase data from the React page through the Express API. I updated the Node.js service to exclude prices and quantities from the response for maintenance staff, then tested the change locally.
+
+**One laptop, two views** · Fictional example
+
+| Asset details | Department manager | Maintenance technician |
+| :--- | :--- | :--- |
+| Asset code | `DEMO-042` | `DEMO-042` |
+| Repair status | In progress | In progress |
+| Quantity | 1 | 🔒 Omitted |
+| Unit price | ₹48,000 | 🔒 Omitted |
+| Total amount | ₹48,000 | 🔒 Omitted |
+
+**[View code](https://github.com/Taha4962/assetflow-ccl)** · **[See the service change](https://github.com/Taha4962/assetflow-ccl/commit/ef3f727c327e2fb4845b37e7729f4e068c200c14#diff-7cb55cc174f5fd3edfb192eceef1e7bf2917195ae406f57648e7b578bf2867e8)** · [Open app](https://assetflow-ccl.vercel.app/login)
 
 ## 🧰 Technical skills
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=js,ts,py" width="104" alt="JavaScript, TypeScript, Python"><br>JavaScript · TypeScript · SQL · Python (basic) |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite" width="185" alt="React, Next.js, HTML, CSS, Tailwind CSS, Vite"><br>React · Next.js · HTML · CSS · Tailwind CSS · Vite |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" width="104" alt="Node.js, Express, FastAPI"><br>Node.js · Express · FastAPI · REST APIs · JWT |
-| **Data & storage** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,appwrite" width="140" alt="PostgreSQL, MongoDB, Prisma, Appwrite"><br>PostgreSQL · MongoDB · Prisma · Appwrite |
-| **Tools & deployment** | <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel" width="176" alt="Git, GitHub, Postman, VS Code, Vercel"><br>Git · GitHub · Postman · VS Code · Vercel · Render |
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-34495E?style=for-the-badge)
+![Python (basic)](https://img.shields.io/badge/Python_%28basic%29-34648F?style=for-the-badge&logo=python&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-C84621?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-075985?style=for-the-badge&logo=tailwindcss&logoColor=67E8F9)
+![Vite](https://img.shields.io/badge/Vite-6346C6?style=for-the-badge&logo=vite&logoColor=white)
+
+**Backend & APIs**
+
+![Node.js](https://img.shields.io/badge/Node.js-327334?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-282C34?style=for-the-badge&logo=express&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-075985?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-007D73?style=for-the-badge&logo=fastapi&logoColor=white)
+
+**Databases & ORM**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-116743?style=for-the-badge&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-283B53?style=for-the-badge&logo=prisma&logoColor=white)
+
+**Authentication & integrations**
+
+![JWT](https://img.shields.io/badge/JWT-252525?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Clerk](https://img.shields.io/badge/Clerk-5641C2?style=for-the-badge&logo=clerk&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-2959B9?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+**Cloud & deployment**
+
+![Appwrite](https://img.shields.io/badge/Appwrite-C92158?style=for-the-badge&logo=appwrite&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-101010?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-354052?style=for-the-badge&logo=render&logoColor=white)
+
+**Development tools**
+
+![Git](https://img.shields.io/badge/Git-C83E25?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-C54518?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-006DAD?style=for-the-badge)
 
 ## 🚀 More projects
 
 ### 🎓 [NIIST Academia](https://github.com/Taha4962/niist-academia) · Academic management
 
-Faculty can spot attendance below **75%** and track project milestones. I helped define requirements, review code, debug issues and deploy the application.
+**React · Node.js · PostgreSQL · FastAPI**
 
-**React · Node.js · PostgreSQL · FastAPI**  
-[Source code](https://github.com/Taha4962/niist-academia) · [Open app](https://niist-academia.onrender.com/)
+- Faculty can flag attendance below **75%** and review student project milestones.
+- I helped define requirements, review code, debug issues and deploy the application.
+
+**[View code](https://github.com/Taha4962/niist-academia)** · [Open app](https://niist-academia.onrender.com/)
 
 ### 💬 [LAMA AI](https://github.com/Taha4962/ai-chat-application) · AI chat
 
-I wrote the backend route that saves and retrieves conversations in MongoDB. Users can reopen earlier chats and ask questions about uploaded images.
+**React · Express · MongoDB · Gemini API · Clerk**
 
-**React · Express · MongoDB · Gemini API · Clerk**  
-[Source code](https://github.com/Taha4962/ai-chat-application)
+- Users can ask questions about uploaded images and return to earlier conversations.
+- I wrote the backend route that saves and retrieves chat history in MongoDB.
+
+**[View code](https://github.com/Taha4962/ai-chat-application)** · [Open app](https://ai-chat-application-ruddy.vercel.app/)
 
 ### ☁️ [Store It](https://github.com/Taha4962/Store_It) · Cloud storage
 
-I followed a tutorial to build a file manager with email verification, uploads, search and sharing. The dashboard breaks down storage use by file type.
+**Next.js · TypeScript · Appwrite · Tailwind CSS**
 
-**Next.js · TypeScript · Appwrite · Tailwind CSS**  
-[Source code](https://github.com/Taha4962/Store_It) · [Open app](https://storeit-eight-teal.vercel.app/sign-in)
+- Users can upload, search and share files, then check storage usage by file type.
+- I built this tutorial-based project to practise email verification and file management with Appwrite.
+
+**[View code](https://github.com/Taha4962/Store_It)** · [Open app](https://storeit-eight-teal.vercel.app/sign-in)
 
 ## 🤝 Get in touch
 
-I’m looking for my first full-time software development role and am also open to paid internships.
+I’m looking for a full-time frontend or full-stack JavaScript role in India. I’m open to relocating for on-site work and also consider paid internships.
 
 **[tahakhan.dev@outlook.com](mailto:tahakhan.dev@outlook.com)** · [LinkedIn](https://www.linkedin.com/in/taha4962/)
